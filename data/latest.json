@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "collected_at": "2026-11-29T05:19:52.712868+09:00",
+  "collected_at": "2026-11-29T10:27:44.978666+09:00",
   "agencies": [
     "대통령실",
     "국무조정실",
@@ -28,5 +28,66 @@
     "법제처",
     "식품의약품안전처"
   ],
-  "items": []
+  "items": [
+    {
+      "date": "2026-11-29",
+      "agency": "국가보훈부",
+      "title": "강원대병원 및 제주대병원, 12월 1일부터 준보훈병원 진료 개시",
+      "summary": "261129 보도자료(강원대병원 및 제주대병원, 12월 1일부터 준보훈병원 진료 개시)",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791267",
+      "unverified": false,
+      "media_press": "뉴시스",
+      "media_title": "강원대 ·제주대 병원 , 12월 1일부터 준보훈 병원 진료…보훈의료 지원 확... 새 창 열림",
+      "media_link": "https://www.newsis.com/view/NISX20261129_0003887461",
+      "media_checked_at": "2026-11-29T10:26:36.176875+09:00"
+    },
+    {
+      "date": "2026-11-29",
+      "agency": "교육부",
+      "title": "데이터로 읽는 우리 교육 제19호 발간",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791266",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-11-29T10:26:36.176875+09:00"
+    },
+    {
+      "date": "2026-11-29",
+      "agency": "교육부",
+      "title": "교육부 청년 실습생(청년인턴) 제도 운영 사례 발표회 개최",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791265",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "[게시판] 교육부 '국립대 청년 인턴' 운영사례 발표회 개최 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261127121000530?input=1195m",
+      "media_checked_at": "2026-11-29T10:26:36.176875+09:00"
+    },
+    {
+      "date": "2026-11-29",
+      "agency": "교육부",
+      "title": "아시아·태평양 경제협의체(APEC) 11개국 고위정책가들, 함께 교육의 미래를 논의한다",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791264",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "APEC 11개국 고위정책가들, 서울서 '미래 AI교육' 논의한다 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261127117600530?input=1195m",
+      "media_checked_at": "2026-11-29T10:26:36.176875+09:00"
+    },
+    {
+      "date": "2026-11-29",
+      "agency": "교육부",
+      "title": "2026년 전국육아종합지원센터 운영 우수기관 시상 및 화합의 장 마련",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791263",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "[게시판] 전국 육아종합지원센터 운영 우수기관 시상 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261127114600530?input=1195m",
+      "media_checked_at": "2026-11-29T10:26:36.176875+09:00"
+    }
+  ]
 }
