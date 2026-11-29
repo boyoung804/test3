@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "collected_at": "2026-11-30T02:56:09.706434+09:00",
+  "collected_at": "2026-11-30T08:55:37.804754+09:00",
   "agencies": [
     "대통령실",
     "국무조정실",
@@ -28,5 +28,162 @@
     "법제처",
     "식품의약품안전처"
   ],
-  "items": []
+  "items": [
+    {
+      "date": "2026-11-30",
+      "agency": "식품의약품안전처",
+      "title": "[보도참고] 의료기기 온라인 불법광고, 온라인 판매처 등을 통한 소비자 고지 추진",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791337",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-11-30T08:52:37.582290+09:00"
+    },
+    {
+      "date": "2026-11-30",
+      "agency": "식품의약품안전처",
+      "title": "[보도참고] 식약처, 체외진단 인사이트 포럼 2026 개최",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791336",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "[부산소식] 부산시, 식약처 식중독 예방관리 최우수기관 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261130014500051?input=1195m",
+      "media_checked_at": "2026-11-30T08:52:37.582290+09:00"
+    },
+    {
+      "date": "2026-11-30",
+      "agency": "식품의약품안전처",
+      "title": "[보도참고] 식약처, 집속형초음파자극시스템 심사 가이드라인 마련",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791334",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-11-30T08:52:37.582290+09:00"
+    },
+    {
+      "date": "2026-11-30",
+      "agency": "식품의약품안전처",
+      "title": "식약처, 다회용기 안심세척업소 20개소 시범인증",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791333",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "식약처, ' 다회용기 우수 세척업소' 20곳 시범인증 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261130020200017?input=1195m",
+      "media_checked_at": "2026-11-30T08:52:37.582290+09:00"
+    },
+    {
+      "date": "2026-11-30",
+      "agency": "문화체육관광부",
+      "title": "2027년 열두 달, 민화 속 호랑이가 떠난  한국 여행으로 채운다",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791331",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "호랑이가 소개하는 한국의 열두 달…해외홍보 달력 1만7천부 배포 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261130017900005?input=1195m",
+      "media_checked_at": "2026-11-30T08:52:37.582290+09:00"
+    },
+    {
+      "date": "2026-11-30",
+      "agency": "문화체육관광부",
+      "title": "'레디(Ready), 셋(Set), 스크롤(Scroll)!' 웹툰 속 세상이 현실에 펼쳐진다",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791330",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "서울서 웹툰 속 가상 세상 열린다…내달 '월드웹툰페스티벌' 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261130014100005?input=1195m",
+      "media_checked_at": "2026-11-30T08:52:37.582290+09:00"
+    },
+    {
+      "date": "2026-11-30",
+      "agency": "식품의약품안전처",
+      "title": "(부처합동)왕겨, 주류·식초 제조 원료로 활용할 수 있는 길 열려",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791332",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-11-30T08:52:37.582290+09:00"
+    },
+    {
+      "date": "2026-11-30",
+      "agency": "국가데이터처",
+      "title": "2026년 10월 산업활동동향",
+      "summary": "(생산) 전산업 생산은 광공업(-3.6%)*, 서비스업(-1.6%)** 등에서 생산이 줄어 전월대비 2.1% 감소     * 반도체, 자동차 등에서 감소   ** 도소매, 전문·과학·기술 등에서 감소□ (소비) 소매판매는 음식료품, 의복 등에서 판매가 줄어 전월대비 4.2% 감소 □ (투자) 설비투자는 기계류에서 투자가 줄어 전월대비 0.9% 감소, 건설기성은 건축 및 토목에서 공사실적이 줄어 전월대비 5.6% 감소□ (경기) 동행종합지수 순환변동치는 전월대비 0.4p 하락, 선행종합지수 순환변동치는 전월대비 0.4p 하락…",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791335",
+      "unverified": false,
+      "media_press": "뉴스1",
+      "media_title": "[속보] 10월 생산 2.1%·소비 4.2%·투자 0.9%↓…두달 만에 '트리플 감소... 새 창 열림",
+      "media_link": "https://www.news1.kr/economy/trend/6369760",
+      "media_checked_at": "2026-11-30T08:52:37.582290+09:00"
+    },
+    {
+      "date": "2026-11-30",
+      "agency": "보건복지부",
+      "title": "국민 삶 바꾼 보건복지부 우수 정책 제3회 '힘이 되는 평생 친구상' 시상",
+      "summary": "제3회 공무원 특별성과 포상금 총 15개 정책, 65명 선정, 총 8,400만 원 지급\n전문가 심사, 국민·직원 투표 거쳐 신청주의 개선, 틈새돌봄서비스 도입 등 국민 체감 높은 과제 선정",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791327",
+      "unverified": false,
+      "media_press": "뉴시스",
+      "media_title": "신청주의 개선, 틈새돌봄 등 우수 정책 만든 공무원 포상 새 창 열림",
+      "media_link": "https://www.newsis.com/view/NISX20261127_0003886646",
+      "media_checked_at": "2026-11-30T08:52:37.582290+09:00"
+    },
+    {
+      "date": "2026-11-30",
+      "agency": "국토교통부",
+      "title": "더 안전하고 편리한 공항,국민의 의견을 듣는다",
+      "summary": "12월 7일 세종에서 「제7차 공항개발 종합계획」 공청회 열려",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791326",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-11-30T08:52:37.582290+09:00"
+    },
+    {
+      "date": "2026-11-30",
+      "agency": "국토교통부",
+      "title": "'26년 10월 주택통계",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791325",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-11-30T08:52:37.582290+09:00"
+    },
+    {
+      "date": "2026-11-30",
+      "agency": "기후에너지환경부",
+      "title": "국가생물종목록 6만 2,604종 통계, 그림과 도표로 한눈에 본다",
+      "summary": "국립생물자원관, '통계로 보는 국가생물다양성 2025' 발간기후에너지환경부 소속 국립생물자원관(관장 유호)은 우리나라 생물다양성 현황과 변화를 한눈에 볼 수 있는 '통계로 보는 국가생물다양성 2025(이하 통계자료집)'를 국가생물다양성 정보공유체계 누리집(kbr.go.kr)에 전자책(e-book)으로 11월 30일 공개한다고 밝혔다.이번 통계자료집에 따르면 국가생물종목록에 수록된 우리나라 생물종은 2024년 6만 1,230종에서 2025년 6만 2,604종으로 1,374종 늘었다. 국제적 멸종위기종은 4만 909종에서 4만 1,05",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791328",
+      "unverified": false,
+      "media_press": "뉴시스",
+      "media_title": "국내 생물 종 6만2604종… 생물다양성 변화 한눈에 본다 새 창 열림",
+      "media_link": "https://www.newsis.com/view/NISX20261129_0003887691",
+      "media_checked_at": "2026-11-30T08:52:37.582290+09:00"
+    },
+    {
+      "date": "2026-11-30",
+      "agency": "재정경제부",
+      "title": "'26.10월 산업활동동향 및 평가",
+      "summary": "입니다. 자세한 내용은 첨부파일을 참고해 주시기 바랍니다.문의. 재정경제부 경제정책국 경제분석과 김수현 (044-215-2731)",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791340",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-11-30T08:52:37.582290+09:00"
+    }
+  ]
 }
