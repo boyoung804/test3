@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "collected_at": "2026-12-04T14:48:03.431021+09:00",
+  "collected_at": "2026-12-04T23:12:20.192516+09:00",
   "agencies": [
     "대통령실",
     "국무조정실",
@@ -31,15 +31,231 @@
   "items": [
     {
       "date": "2026-12-04",
+      "agency": "외교부",
+      "title": "2026년도 재외공관장회의 '다자외교' 중점의제 전략회의 개최(12.4.)",
+      "summary": "2026년도 재외공관장회의 중점의제 전략회의②*\n'다자외교' 세션이 12.4.(금) 오후 장욱진 글로벌다자외교조정관 및 재외공관장 23명이 참석한 가운데 개최되었다. 참석자들은 급변하는 국제정세 속에서 국익 증진에 기여하는 실용적 다자외교 추진 방향과 구체적인 실행 방안에 대해 심도 있는 토의를 진행하였다* 중점의제 전략회의 ②에서는 ▴개발협력 ▴다자외교 ▴실용과 연대의 글로벌 리더십 제하 총 3개 세션이 동 시간대에 개최 장욱진 글로벌다자외교조정관은 개회사를 통해 기존 다자질서가 각종 도전에 직면한 상황에서 한국의 역할에 대한 국",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792419",
+      "unverified": false,
+      "media_press": "뉴시스",
+      "media_title": "재외공관장들, 지역별 실용 외교 전략 논의…\"美주정부·경제계 소통 강... 새 창 열림",
+      "media_link": "https://www.newsis.com/view/NISX20261204_0003896811",
+      "media_checked_at": "2026-12-04T23:07:26.552892+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "agency": "외교부",
+      "title": "글로벌 보건 위기,  협력으로 잇고 혁신으로 풀다",
+      "summary": "장욱진 외교부 글로벌다자외교조정관은 12.4.(금) 외교부 청사에서 크리스 엘리야스(Chris Elias) 게이츠재단 글로벌 개발 부문 회장을 접견하였다.※ 게이츠재단은 2000년 설립되어 ▴글로벌 보건 의료체계 강화, ▴빈곤 및 질병 퇴치, ▴디지털 기술 접근성 확대를 목표로 활동 중인 세계 최대 규모 민간 재단으로, 주요 감염병 예방 및 퇴치를 주도하는 글로벌 보건기구(글로벌펀드, Gavi, CEPI 등) 지원 중※ 엘리야스 글로벌 개발 부문 회장은 게이츠재단 한국사무소 개소식 계기 방한 장 조정관은 글로벌 보건 협력을 중시하는",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792418",
+      "unverified": false,
+      "media_press": "뉴스1",
+      "media_title": "외교부 , ' 글로벌 혁신을 위한 미래대화' 개최…문화적 연대 논의 새 창 열림",
+      "media_link": "https://www.news1.kr/diplomacy/defense-diplomacy/6353512",
+      "media_checked_at": "2026-12-04T23:07:26.552892+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "agency": "외교부",
+      "title": "2026년도 재외공관장회의 계기 문화·공공외교 심층토의 개최",
+      "summary": "외교부는 12.4.(금) 2026년도 재외공관장회의 계기에 「세계로 뻗어가는 K-컬처」를 주제로 문화·공공외교 분야에서 K-컬처 확산을 위한 재외공관의 역할에 대해 핵심의제 심층토의를 개최하였다. 임상우 공공외교·영사안전대사는 모두발언을 통해 K-컬처에 대한 관심이 높아지고 있는 현 시점에서 현지 네트워크를 구축하고 있는 공관의 적극적인 역할을 당부하였다. 이어서 예진해 넷플릭스코리아 본부장이 지난 10년간 K-콘텐츠가 세계로 확산된 흐름을 짚으며, K-콘텐츠 성공의 바탕에는 창작자와 기업, 정부 간 균형있는 협력이 있었다고 하며 ",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792417",
+      "unverified": false,
+      "media_press": "뉴시스",
+      "media_title": "재외공관장들, 지역별 실용외교 전략 논의…\"美주정부·경제계 소통 강... 새 창 열림",
+      "media_link": "https://www.newsis.com/view/NISX20261204_0003896811",
+      "media_checked_at": "2026-12-04T23:07:26.552892+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "agency": "국무조정실",
+      "title": "[보도자료] 한성숙 국무총리 주재 공공누리집 UI/UX 위원회",
+      "summary": "국민 일상 속 작은 불편까지,총리가 직접 챙기는 공공서비스 혁신-국무총리 주재 ｢공공누리집 UI/UX 위원회｣, 정부24·코레일+·홈택스 개선방안 발표\n주요 공공누리집 서비스 이용 전 과정에 걸친 국민 불편사항 개선",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792407",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-04T23:07:26.552892+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "agency": "보건복지부",
+      "title": "어디서나 안심하고 치료받는 공공보건의료체계 구축 위한 중장기 계획 수립",
+      "summary": "제1차 공공보건의료정책심의위원회에서 제3차 공공보건의료 기본계획 심의·의결\n공공의료 거버넌스 전환 공공의료기관 기능 및 역할 강화 공공의료 인력 및 기반 강화 3대 추진전략 및 11개 중점과제 추진",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792402",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-04T23:07:26.552892+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "agency": "법무부",
+      "title": "현장이 묻고, AI가 답하다.",
+      "summary": "법무부, 2026년도 ｢이민정책·행정 혁신 발표회｣ 개최 법무부(장관 이용철)는 12월 4일(금) 정부과천청사 국제회의실에서 ｢2026년 이민정책·행정 혁신 발표회｣ 본선 심사 및 시상식을 개최하였다.    [※ 상세내용 첨부파일 참조]",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792401",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-04T23:07:26.552892+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "agency": "외교부",
+      "title": "외교부-유엔군축연구소(UNIDIR), 우주안보 분야 도상훈련 공동 개최",
+      "summary": "외교부와 유엔군축연구소(UNIDIR: United Nations Institute for Disarmament Research)는 12.4.(금) 서울에서 「우주안보 분야 도상훈련(Regional Tabletop Exercise on Space Security)」을 공동으로 개최하였다.    ※ 도상훈련(Tabletop Exercise, TTX): 가상의 위기 상황을 설정하고 토의를 통해 상황 전개에 따른 의사결정 및 대응 방안을 모색하는 모의훈련  이번 행사에는 역내 국가의 정부 관계자, 국제기구 및 학계·싱크탱크 전문가 20여 ",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792398",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-04T23:07:26.552892+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "agency": "행정안전부",
+      "title": "행안부, 2027년 업무 계획에 청년 아이디어 담는 '2030청년자문단 워크숍' 개최",
+      "summary": "12월 4일(금) '청년의 질문에서 시작되는 정책의 변화' 주제로 워크숍 열어\n제4기 자문단 첫 청년영향평가 진행 및 행안·과기정통·문체부 3개 부처 자문단 합동 교류",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792396",
+      "unverified": false,
+      "media_press": "뉴스1",
+      "media_title": "행안부, 내년 업무계획에 청년 의 견 반영…' 청년 자문단' 워크숍 새 창 열림",
+      "media_link": "https://www.news1.kr/local/moi/6375817",
+      "media_checked_at": "2026-12-04T23:07:26.552892+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "agency": "농림축산식품부",
+      "title": "농식품부 차관, 충북 찾아 겨울철 가축전염병 대응상황 점검",
+      "summary": "김종구 농림축산식품부(이하 '농식품부') 차관은 12월 4일(금), 충청북도 음성군 재난상황실과 거점소독시설을 방문하여 고병원성 조류인플루엔자(AI)와 구제역 방역 대책 추진상황을 점검하고, 현장 관계자들을 격려하였다.   이번 현장점검에서는 최근 발생 중인 고병원성 AI와 구제역을 차단하기 위해 지역 단위 방역조치와 백신접종 이행상황 등을 중점 점검하였다.     * 고병원성 AI 6개 시군 11건 발생('26.11.3.~), 구제역 4개 시군 21건 발생('26.1.30.~)   김종구 차관은 먼저 음성군 재난상황실을 방문하였으",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792390",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "[동정] 김종구 농식품부 차관 , 충북서 겨울 가축전염병 대응 상황 점검 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261204110700030?input=1195m",
+      "media_checked_at": "2026-12-04T23:07:26.552892+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "agency": "고용노동부",
+      "title": "(참고) 「(약칭) 초광역특구법 관련 원포인트 사회적 대화」 제13차 실무협의체 개최",
+      "summary": "고용노동부(장관 김영훈)는 12.4.(금) 이해당사자인 노사와 관계부처가 모두 참여하는「(약칭) 초광역특구법 관련 원포인트 사회적 대화」제13차 실무협의체(실장급)*를 개최했다고 밝혔다.* 실무협의체 참석자 (노동계) 한국노총 정책본부장, 민주노총 정책실장 (경영계) 경총 이사, 대한상의 본부장 (정부) 노동부, 국조실, 산업부 실국장  (경사노위) 기획위원(代)오늘 회의에서는 그간의 논의 내용을 재확인하고, 향후 논의계획을 결정하였다.제14차 실무협의체는 12.15.(화) 12:00에 개최하여 노동특례 적용절차, 인력양성, 산업안",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792389",
+      "unverified": false,
+      "media_press": "뉴시스",
+      "media_title": "초광역특구 노사정 대화 2라운드…'주 52시간 예외' 다시 테이블로 새 창 열림",
+      "media_link": "https://www.newsis.com/view/NISX20261204_0003896535",
+      "media_checked_at": "2026-12-04T23:07:26.552892+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "agency": "식품의약품안전처",
+      "title": "[보도참고] 무신고 소분·판매한 과·채가공품 회수 조치",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792388",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-04T23:07:26.552892+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "agency": "고용노동부",
+      "title": "부산에서 「지역 청년의 내일을 그리다」 타운홀미팅 개최",
+      "summary": "지역 산업 육성과 광역 협력으로 지역 청년의 취업·정주 이끈다\n고용노동부(장관 김영훈)는 12월 4일 부산 영도구 스페이스원지에서 지역 청년들과 함께 일자리 해법을 모색하는 \"지역 청년의 내일을 그리다\" 타운홀미팅을 개최했다. 이번 타운홀미팅은 지역 산업 육성과 청년일자리 정책을 연계하여 지역 청년이 지역 기업에 취업하고 지역에 자리잡고 성장할 수 있는 선순환 구조를 만들기 위한 다양한 청년의 의견을 듣기 위해 마련됐다. 현장에는 지역의 재학생과 구직·재직 청년 60여 명을 비롯하여 지역 산업·일자리와 관련한 부울경 지역대학·경영계",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792387",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "청년 지역 일자리 해법 찾는다…노동장관, 부산서 타운홀미팅 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261204064600530?input=1195m",
+      "media_checked_at": "2026-12-04T23:07:26.552892+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "agency": "외교부",
+      "title": "변화에 능동적으로 대응하고  국민을 위해 봉사하는 신임 외교관 배출",
+      "summary": "2026년 「제13회 외교관후보자 정규과정 수료식」이 12.4.(금) 국립외교원 대강당에서 개최되었다.  오늘 수료한 외교관후보자 42명은 1.9.(금) 입교 이래 약 11개월 간의 정규과정을 통해 공직 소명의식, 외교 전문지식, 실무 역량, 외국어 소통 능력 등 외무공무원이 갖추어야 할 기본적인 역량을 배양하였다.※ 외교관후보자 정규과정은 외교관후보자 선발시험 최종합격자를 대상으로 외무공무원으로 임용되기 전 실시하는 의무 교육과정으로, 2026년 과정은 3개의 학기 및 학기외 과정(본부와 재외공관 실습, 산업․안보현장 방문 등)으",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792386",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-04T23:07:26.552892+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "agency": "국무조정실",
+      "title": "[보도자료] 한성숙 국무총리, 사랑의 열매 전달식",
+      "summary": "\"작은 정성이 모여 따듯한 겨울과 희망찬 내일로 이어지길\"\n한성숙 국무총리, 사랑의 열매 전달받고 성금 기부",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792385",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-04T23:07:26.552892+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "agency": "국무조정실",
+      "title": "[보도자료] 제5차 공공갈등 공론화운영위원회",
+      "summary": "'26년 숙의공론화 마무리,첫해 성과를 바탕으로 플랫폼 내실화 추진\n제5차 공공갈등 공론화운영위원회 개최, '26년 공론화 결과 의결",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792384",
+      "unverified": false,
+      "media_press": "뉴스1",
+      "media_title": "정부, 내년 '정책결정형' 공론화 추진…국민 숙의 결과 정책에 반영 새 창 열림",
+      "media_link": "https://www.news1.kr/politics/president/6376538",
+      "media_checked_at": "2026-12-04T23:07:26.552892+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "agency": "문화체육관광부",
+      "title": "한-캐나다 시청각 공동제작 협정 발효",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792383",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "한 · 캐나다 공동제작 드라마·영화, 자국 작품으로 인정 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261204126400005?input=1195m",
+      "media_checked_at": "2026-12-04T23:07:26.552892+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "agency": "과학기술정보통신부",
+      "title": "과기정통부, 인공지능 대리인 사업자 및 이음터·통신사와 간담회 개최",
+      "summary": "서비스 혁신 촉진과 이용자 보호를 위한 '협력' 필요성에 공감\n협의체 지속 운영하며, 국내외 사례 검토 및 실태점검 통해 협력방안 구체화 계획",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792404",
+      "unverified": false,
+      "media_press": "뉴시스",
+      "media_title": "숭실대 AI융합연구원, 산학협력 우수과제로 과기정통부 장관상 수상 새 창 열림",
+      "media_link": "https://www.newsis.com/view/NISX20261204_0003896489",
+      "media_checked_at": "2026-12-04T23:07:26.552892+09:00"
+    },
+    {
+      "date": "2026-12-04",
+      "agency": "과학기술정보통신부",
+      "title": "한계도전 연구개발, 내년도 신규 혁신·도전적 연구 추진을 위한 연구주제 공개",
+      "summary": "혁신·도전적 연구주제에 대한 의견요청서 공개 및 의견 접수(12.4.~12.30.)\n관련 분야 전문가 의견 수렴을 통해 6개 연구주제 구체화",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792406",
+      "unverified": false,
+      "media_press": "뉴시스",
+      "media_title": "혈액형 검사 없는 수혈·전기 없는 냉방…정부, ' 한계도전 R&D' 추진 새 창 열림",
+      "media_link": "https://www.newsis.com/view/NISX20261204_0003895527",
+      "media_checked_at": "2026-12-04T23:07:26.552892+09:00"
+    },
+    {
+      "date": "2026-12-04",
       "agency": "법무부",
       "title": "\"브로커 개입에 따른 외국인근로자 인권침해,  범정부가 함께 막는다\"",
       "summary": "법무부, ｢이주민·동포 인권권익 관계기관 협의체｣ 첫 회의 개최\n모집부터 피해구제까지 단계별 부처 역할 논의법무부(장관 이용철)는 12월 3일(목) 오후 3시 정부과천청사에서 출입국·외국인정책본부 국적통합단장 주재로 문화체육관광부, 농림축산식품부, 고용노동부, 성평등가족부, 해양수산부, 경찰청, 지방자치단체(충청남도) 등이 참석하는 ｢이주민·동포 인권권익 관계기관 협의체｣ 제1차 회의를 개최하였습니다.    [※ 상세내용 첨부파일 참조]",
       "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792369",
       "unverified": false,
-      "media_press": "",
-      "media_title": "",
-      "media_link": "",
-      "media_checked_at": "2026-12-04T14:41:30.505792+09:00"
+      "media_press": "연합뉴스",
+      "media_title": "' 브로커 개입 ' 외국인근로자 착취 막는다…법무부 등 대응 나서 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261204118100004?input=1195m",
+      "media_checked_at": "2026-12-04T23:11:27.817075+09:00"
     },
     {
       "date": "2026-12-04",
@@ -51,7 +267,7 @@
       "media_press": "",
       "media_title": "",
       "media_link": "",
-      "media_checked_at": "2026-12-04T14:41:30.505792+09:00"
+      "media_checked_at": "2026-12-04T23:11:27.817075+09:00"
     },
     {
       "date": "2026-12-04",
@@ -63,7 +279,7 @@
       "media_press": "",
       "media_title": "",
       "media_link": "",
-      "media_checked_at": "2026-12-04T14:41:30.505792+09:00"
+      "media_checked_at": "2026-12-04T23:11:27.817075+09:00"
     },
     {
       "date": "2026-12-04",
@@ -72,10 +288,10 @@
       "summary": "의료기관 미진료예방접종 미접종영유아 건강검진 미검진한 6세 이하 아동 조사 완료, 17,786명에게 복지 서비스 연계",
       "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792358",
       "unverified": false,
-      "media_press": "",
-      "media_title": "",
-      "media_link": "",
-      "media_checked_at": "2026-12-04T14:41:30.505792+09:00"
+      "media_press": "연합뉴스",
+      "media_title": "의료 기록 없는 아동 6만여명 전수조사…학대 정황 5건 확인 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261204098700530?input=1195m",
+      "media_checked_at": "2026-12-04T23:11:27.817075+09:00"
     },
     {
       "date": "2026-12-04",
