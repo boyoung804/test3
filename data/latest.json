@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "collected_at": "2026-12-05T12:32:24.181485+09:00",
+  "collected_at": "2026-12-05T21:34:50.298659+09:00",
   "agencies": [
     "대통령실",
     "국무조정실",
@@ -31,6 +31,42 @@
   "items": [
     {
       "date": "2026-12-05",
+      "agency": "해양수산부",
+      "title": "참다랑어 더 잡을 수 있게 되었다. 대형 참다랑어 어획 쿼터 75.8% 추가 확보",
+      "summary": "대형어 쿼터 501톤에서 881톤으로 증대, 우리나라 단독 연 255톤 추가 확보\n소형어 쿼터의 대형어 전환 계수를 대폭 늘려(1.47→6.37) 대형어 쿼터 확대 가능성 열어   해양수산부(장관 황종우)는 11월 30일(월)부터 12월 5일(토)까지 6일 간 바누아투에서 열린 중서부태평양수산위원회(Western and Central Pacific Fisheries Commission, WCPFC)* 총회에서 2027~2028년에 대한 태평양참다랑어 나라별 연간 어획 쿼터가 최종 확정되었다고 밝혔다.  * 중서부태평양 수역의 다랑어",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792434",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "국내 연안 참다랑어 어획량 늘린다…대형어 쿼터 75.8% 확대 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261204169900051?input=1195m",
+      "media_checked_at": "2026-12-05T21:33:23.632185+09:00"
+    },
+    {
+      "date": "2026-12-05",
+      "agency": "산업통상부",
+      "title": "(참고자료)남미 거대 시장의 문을 다시 두드린다",
+      "summary": "남미 거대 시장의 문을 다시 두드린다\n한-메르코수르 무역협정 협상, 5년 만에 재개키로",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792433",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-05T21:33:23.632185+09:00"
+    },
+    {
+      "date": "2026-12-05",
+      "agency": "외교부",
+      "title": "제21차 유네스코 무형유산보호협약 정부간위원회 폐막",
+      "summary": "가 12월 5일(현지 시간) 폐막하였다. 11월 30일부터 중국 샤먼에서 개최된 이번 회의에서는 대한민국의 「한지 제작의 전통 지식과 기술 및 문화적 실천(Traditional knowledge and skills associated with the production of hanji and related cultural practices in the Republic of Korea)」을 비롯한 유네스코 인류무형유산 대표목록 57건(확장 5건, 목록 간 이동 1건 포함), 긴급보호목록 3건 등 총 60건이 목록에 새로 등재되었다.이",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792430",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "한국은 한지, 북한은 태권도…올해 인류무형유산 60건 등재 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261205042100005?input=1195m",
+      "media_checked_at": "2026-12-05T21:33:23.632185+09:00"
+    },
+    {
+      "date": "2026-12-05",
       "agency": "고용노동부",
       "title": "(참고) 상생과 신뢰로 여는 K-반도체 도약, 「리노공업 노사 상생협약」 체결 김영훈 장관, 창립 48년 만에 첫 단협 및 노사 상생협약 체결한 리노공업 방문",
       "summary": "고용노동부(장관 김영훈)는 12.5.(토) 오전 10시 부산 강서구 소재 반도체 테스트 부품 전문기업인 리노공업(주) 본사를 방문하여 노사 간담회를 개최하고, 회사와 노동조합 간 '노사 상생협약' 체결식에 참석해 노사 양측을 격려했다. 리노공업 노사는 지난 5월 교섭 상견례 이후 임금체계 개편 등을 둘러싸고 이견을 보이며 7월 23일부터 두 달간 파업을 겪는 등 난항을 겪었다.그러나 대화를 포기하지 않고 끈질기게 교섭을 이어간 결과, 교섭 시작 183일 만인 지난 11월 13일 잠정합의안을 도출했으며 조합원 찬반투표(찬성 86.7%",
@@ -39,7 +75,7 @@
       "media_press": "",
       "media_title": "",
       "media_link": "",
-      "media_checked_at": "2026-12-05T12:32:03.671607+09:00"
+      "media_checked_at": "2026-12-05T21:34:06.691289+09:00"
     },
     {
       "date": "2026-12-05",
@@ -51,7 +87,7 @@
       "media_press": "",
       "media_title": "",
       "media_link": "",
-      "media_checked_at": "2026-12-05T12:32:03.671607+09:00"
+      "media_checked_at": "2026-12-05T21:34:06.691289+09:00"
     }
   ]
 }
