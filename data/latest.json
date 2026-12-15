@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "collected_at": "2026-12-15T06:37:14.000139+09:00",
+  "date": "2026-12-16",
+  "collected_at": "2026-12-16T00:42:36.941974+09:00",
   "agencies": [
     "대통령실",
     "국무조정실",
@@ -28,42 +28,5 @@
     "법제처",
     "식품의약품안전처"
   ],
-  "items": [
-    {
-      "date": "2026-12-15",
-      "agency": "교육부",
-      "title": "2026 정부 초청 외국인 장학생 송년의 밤 개최",
-      "summary": "",
-      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793739",
-      "unverified": false,
-      "media_press": "연합뉴스",
-      "media_title": "[게시판] 교육부, 정부 초청 외국인 장학생 '송년의 밤' 개최 새 창 열림",
-      "media_link": "https://www.yna.co.kr/view/AKR20261214162100530?input=1195m",
-      "media_checked_at": "2026-12-15T06:36:33.547727+09:00"
-    },
-    {
-      "date": "2026-12-15",
-      "agency": "교육부",
-      "title": "인공지능(AI) 기술로 세상을 이롭게, 디지털새싹 문제해결 경진대회 성황리에 마쳐",
-      "summary": "",
-      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793738",
-      "unverified": false,
-      "media_press": "",
-      "media_title": "",
-      "media_link": "",
-      "media_checked_at": "2026-12-15T06:36:33.547727+09:00"
-    },
-    {
-      "date": "2026-12-15",
-      "agency": "기후에너지환경부",
-      "title": "화학물질안전원-한국생명공학연구원, 연구실 화학안전 강화위해 손잡는다",
-      "summary": "반도체 연구실 화학사고 예방을 위한 전문기관 간 협력체계 구축▷ 화학안전관리 강화로 안전한 연구환경 조성기후에너지환경부 소속 화학물질안전원(원장 박봉균)은 한국생명공학연구원(원장 권석윤)과 12월 15일 한국생명공학연구원(대전 유성구 소재)에서 반도체 연구실의 화학안전 관리 강화를 위한 업무협약을 체결한다고 밝혔다.이번 업무협약은 다양한 유해화학물질을 취급하는 반도체 연구실에서 화학사고가 발생할 경우 연구 활동 종사자뿐만 아니라 인근 주민과 주변 환경까지 피해가 확대될 우려가 있기 때문에 전문기관 간 협력체계를 구축하기 위해 마련됐",
-      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793737",
-      "unverified": false,
-      "media_press": "",
-      "media_title": "",
-      "media_link": "",
-      "media_checked_at": "2026-12-15T06:36:33.547727+09:00"
-    }
-  ]
+  "items": []
 }
