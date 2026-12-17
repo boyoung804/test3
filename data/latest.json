@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "collected_at": "2026-12-17T03:18:30.544908+09:00",
+  "collected_at": "2026-12-17T09:26:40.259060+09:00",
   "agencies": [
     "대통령실",
     "국무조정실",
@@ -28,5 +28,126 @@
     "법제처",
     "식품의약품안전처"
   ],
-  "items": []
+  "items": [
+    {
+      "date": "2026-12-17",
+      "agency": "산업통상부",
+      "title": "(참고자료)산업부 장관, 美 러트닉 상무장관과  전략투자 등 한미 통상현안 논의",
+      "summary": "산업부 장관, 美 러트닉 상무장관과전략투자 등 한미 통상현안 논의\n한미 전략투자 프로젝트 후속조치 이행현황 점검 -美 상원의원 면담 등 의회 주요인사 아웃리치",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794184",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-17T09:24:10.906505+09:00"
+    },
+    {
+      "date": "2026-12-17",
+      "agency": "보건복지부",
+      "title": "\"성장을 넘어 더 큰 가능성으로\"'2026 바이오헬스 미래인재 어워드 & 포럼' 개최",
+      "summary": "의사과학자·의료AI·바이오헬스 아카데미 등 6개 인재양성 사업 성과 공유",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794177",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "바이오헬스 미래인재 어워드 , 우수 인재 16명·21개 팀 시상 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261216154600530?input=1195m",
+      "media_checked_at": "2026-12-17T09:24:10.906505+09:00"
+    },
+    {
+      "date": "2026-12-17",
+      "agency": "과학기술정보통신부",
+      "title": "7대 SEED 양자 분야 추진 가속화…국산 양자컴퓨터 개발 본격 착수",
+      "summary": "배경훈 부총리 주재 ｢7대 SEED｣ 양자 산업계 간담회 개최\n｢국산 양자컴퓨터 그랜드 제조 챌린지('27~'29, 990억 원)｣ 내년 1월 조기 착수",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794168",
+      "unverified": false,
+      "media_press": "뉴시스",
+      "media_title": "990억 투입해 '기업 주도' 국산 양자컴 만든다…2029년 상용화 목표 새 창 열림",
+      "media_link": "https://www.newsis.com/view/NISX20261216_0003912107",
+      "media_checked_at": "2026-12-17T09:24:10.906505+09:00"
+    },
+    {
+      "date": "2026-12-17",
+      "agency": "문화체육관광부",
+      "title": "예술경영지원센터와 국립문화공간재단 통합 절차 완료",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794163",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "예술경영지원센터 · 국립문화공간재단 통합 행정절차 완료 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261217033800005?input=1195m",
+      "media_checked_at": "2026-12-17T09:24:10.906505+09:00"
+    },
+    {
+      "date": "2026-12-17",
+      "agency": "문화체육관광부",
+      "title": "제3기 공공디자인위원회,  '제2차 공공디자인 진흥 종합계획' 심의",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794162",
+      "unverified": false,
+      "media_press": "뉴스1",
+      "media_title": "문체부, 2030년 공공디자인 종합계획 세웠다 새 창 열림",
+      "media_link": "https://www.news1.kr/life-culture/performance-exhibition/6389491",
+      "media_checked_at": "2026-12-17T09:24:10.906505+09:00"
+    },
+    {
+      "date": "2026-12-17",
+      "agency": "문화체육관광부",
+      "title": "'2026 공예트렌드페어', '수집의 감각' 일깨우다",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794161",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "수집하고 싶어지는 공예 품 만난다…' 공예트렌드페어 ' 개막 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261217027500005?input=1195m",
+      "media_checked_at": "2026-12-17T09:24:10.906505+09:00"
+    },
+    {
+      "date": "2026-12-17",
+      "agency": "문화체육관광부",
+      "title": "관광벤처의 혁신 성과를 한자리에, '2026 관광벤처의 날' 개최",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794160",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "문체부, '2026 관광벤처의 날' 개최…우수 관광벤처 37곳 시상 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261217031800030?input=1195m",
+      "media_checked_at": "2026-12-17T09:24:10.906505+09:00"
+    },
+    {
+      "date": "2026-12-17",
+      "agency": "식품의약품안전처",
+      "title": "[보도참고자료] 식약처  바이오의약품 분야 민·관 협력 성과 공유",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794159",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-17T09:24:10.906505+09:00"
+    },
+    {
+      "date": "2026-12-17",
+      "agency": "국토교통부",
+      "title": "누구나, 어디서나, 편안하게 이동하는 대한민국, 국민과 함께 만들어 갑니다",
+      "summary": "제5차 교통약자 이동편의 증진계획 및 「교통약자법」 전부개정안 공청회 개최",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794156",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-17T09:24:10.906505+09:00"
+    },
+    {
+      "date": "2026-12-17",
+      "agency": "기후에너지환경부",
+      "title": "파도가 밀려오면 모래 속으로 '쏙'… 제주 바닷가서 두더지게 국내 첫 발견",
+      "summary": "열대·아열대 연안에 분포하는 갑각류… 국내 생물다양성 정보 새롭게 확보기후에너지환경부 소속 국립생물자원관(관장 유호)은 제주도 서귀포시 바닷가에서 국내에 기록된 적이 없는 두더지게(가칭)를 처음 발견했다고 밝혔다.국립생물자원관 연구진은 올해 7월 '아열대성 동물의 한반도 유입 현황 조사' 과정에서 제주도 서귀포시 안덕면 해안에서 해당 미기록종을 채집했으며, 이후 외부 형태적 특징과 유전자 분석을 통해 두더지게임을 확인했다.두더지게(Hippa truncatifrons, 히파 트룬카티프론스)는 열대 및 아열대 바닷가에 사는 갑각류로, ",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794157",
+      "unverified": false,
+      "media_press": "뉴시스",
+      "media_title": "제주 해안서 국내 미기록 두더지게 첫 발견…열대·아열대 생물 유입 확... 새 창 열림",
+      "media_link": "https://www.newsis.com/view/NISX20261216_0003911942",
+      "media_checked_at": "2026-12-17T09:24:10.906505+09:00"
+    }
+  ]
 }
