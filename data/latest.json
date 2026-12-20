@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "collected_at": "2026-12-20T08:25:35.439652+09:00",
+  "collected_at": "2026-12-20T11:13:41.492275+09:00",
   "agencies": [
     "대통령실",
     "국무조정실",
@@ -28,5 +28,90 @@
     "법제처",
     "식품의약품안전처"
   ],
-  "items": []
+  "items": [
+    {
+      "date": "2026-12-20",
+      "agency": "국토교통부",
+      "title": "2026년 공동주택 우수관리단지 선정",
+      "summary": "공동체 문화 조성에 기여한 전남광주의 「용산모아엘가에듀파크」 '최우수' 선정",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794581",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "올해 최우수 관리 공동주택에 전남광주 용산모아엘가에듀파크 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261220018800003?input=1195m",
+      "media_checked_at": "2026-12-20T11:12:02.351299+09:00"
+    },
+    {
+      "date": "2026-12-20",
+      "agency": "국토교통부",
+      "title": "소화물배송대행서비스사업자 인증제 시행 5년,  안전과 상생의 문화 확산",
+      "summary": "인증제 시행 5년간 산업 발전·종사자 보호·소비자보호 연계 선순환 구조 구축",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794580",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-20T11:12:02.351299+09:00"
+    },
+    {
+      "date": "2026-12-20",
+      "agency": "국토교통부",
+      "title": "양양공항, 3년 7개월 만에국제선 정기편 하늘길 다시 열린다",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794579",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "양양공항 국제선 정기편 3년 7개월만에 재개…상하이 주 2회 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261220020200003?input=1195m",
+      "media_checked_at": "2026-12-20T11:12:02.351299+09:00"
+    },
+    {
+      "date": "2026-12-20",
+      "agency": "국토교통부",
+      "title": "인천 제물포역에 주택 3,497호 첫 삽,  도심 공공주택 복합사업 본격화",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794578",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "인천 제물포역 도심복합사업 착공…3천497가구 공급 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261220007900003?input=1195m",
+      "media_checked_at": "2026-12-20T11:12:02.351299+09:00"
+    },
+    {
+      "date": "2026-12-20",
+      "agency": "해양수산부",
+      "title": "육상폐기물 해양배출 금지 10년, 되살아나는 바다",
+      "summary": "해저퇴적물 내 유해 유기오염물질 농도 최대 89% 감소\n해양수산부의 폐기물 해양배출 규제 및 배출해역 관리 정책 효과 확인   해양수산부(장관 황종우)는 한국해양과학기술원(원장 이희승)의 폐기물 배출 해역에 대한 장기 연구 결과, 해양폐기물 배출해역의 해저퇴적물 내 유해 유기 오염물질 농도가 크게 감소한 것으로 확인됐다고 밝혔다.  정부는 해양환경 보호를 위해 2006년부터 폐기물 해양배출을 단계적으로 감축*해 왔으며, 2016년부터는 수산가공 잔재물 등 국제협약에서 허용하는 일부 물질**을 제외한 폐기물의 해양배출을 전면 금지했다",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794577",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "육상폐기물 해양배출 감축 10년…해저 오염물질 큰 폭 감소 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261218141200051?input=1195m",
+      "media_checked_at": "2026-12-20T11:12:02.351299+09:00"
+    },
+    {
+      "date": "2026-12-20",
+      "agency": "해양수산부",
+      "title": "해수부, 부산시·금융기관 등과 1,000억 원 규모의 '해양수도권 육성 지원 펀드' 공식 출범",
+      "summary": "해진공·캠코·부산시·BNK와 공동 출자로 내년 초부터 선박금융·지역 스타트업 등 본격 투자   해양수산부(장관 황종우)는 12월 21일(월) 14시 부산 롯데 시그니엘에서 부산광역시(시장 전재수), 한국해양진흥공사(사장 안병길), 한국자산관리공사(사장 정정훈), BNK금융그룹(회장 빈대인)과 함께 '해양수도권 육성 지원 펀드 출범식'을 개최하고 상호 협력 업무협약(MOU)을 체결한다고 밝혔다.  이번 펀드는 해양수도권 육성을 뒷받침하고 관련 산업에 적기에 투자할 수 있는 기반을 마련하기 위해 중앙·지방·민간이 함께 참여해 총 1,0",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794576",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "' 해양수도권 육성 ' 1천억원 펀드 출범…해운업·부산 기업 지원 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261218121100051?input=1195m",
+      "media_checked_at": "2026-12-20T11:12:02.351299+09:00"
+    },
+    {
+      "date": "2026-12-20",
+      "agency": "국가보훈부",
+      "title": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794575",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-20T11:12:02.351299+09:00"
+    }
+  ]
 }
