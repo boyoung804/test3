@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "collected_at": "2026-12-22T01:57:39.788732+09:00",
+  "collected_at": "2026-12-22T08:33:44.789066+09:00",
   "agencies": [
     "대통령실",
     "국무조정실",
@@ -28,5 +28,150 @@
     "법제처",
     "식품의약품안전처"
   ],
-  "items": []
+  "items": [
+    {
+      "date": "2026-12-22",
+      "agency": "법무부",
+      "title": "「초국가범죄 30일 섬멸 작전」 캄보디아 단체송환 포함 역대 최대 146명 송환",
+      "summary": "한 달간(11.23.∼12.22.) 동남아·중국 등 7개국에서 초국가범죄 피의자 집중 송환... 캄보디아 3차 단체송환으로 대미 장식\n'캄보디아 마약왕', '제2의 박왕열'로 불리는 핵심 마약사범 임시인도, 수백억 원대 사기·성착취 스캠 조직의 총책 등 대거 압송",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794830",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-22T08:31:12.660704+09:00"
+    },
+    {
+      "date": "2026-12-22",
+      "agency": "문화체육관광부",
+      "title": "'27년, 11개 시도의 23개 국제대회 개최 지원, 지역·관광 경제 도약 이끈다",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794829",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-22T08:31:12.660704+09:00"
+    },
+    {
+      "date": "2026-12-22",
+      "agency": "문화체육관광부",
+      "title": "'케이-컬처' 확산과 수출 지원 전초기지로서의  재외한국문화원의 역할 논의",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794828",
+      "unverified": false,
+      "media_press": "뉴스1",
+      "media_title": "강유정 문체부 장관, 재외한국문화원장들과 얼굴 맞댄다 새 창 열림",
+      "media_link": "https://www.news1.kr/life-culture/general-cultural/6394434",
+      "media_checked_at": "2026-12-22T08:31:12.660704+09:00"
+    },
+    {
+      "date": "2026-12-22",
+      "agency": "식품의약품안전처",
+      "title": "화장품 업계 대상 식약처 사칭 위조 공문 주의 당부",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794825",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-22T08:31:12.660704+09:00"
+    },
+    {
+      "date": "2026-12-22",
+      "agency": "식품의약품안전처",
+      "title": "식약처, 화장품 안전성 평가 부담은 낮추고, 글로벌 경쟁력 높였다!",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794824",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-22T08:31:12.660704+09:00"
+    },
+    {
+      "date": "2026-12-22",
+      "agency": "식품의약품안전처",
+      "title": "식약처, 민·관 협업으로 온라인 식품 부당광고·불법유통 게시물 334건 적발",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794823",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-22T08:31:12.660704+09:00"
+    },
+    {
+      "date": "2026-12-22",
+      "agency": "식품의약품안전처",
+      "title": "식약처, 사랑의 연탄 나눔 자원봉사 실시",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794820",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-22T08:31:12.660704+09:00"
+    },
+    {
+      "date": "2026-12-22",
+      "agency": "식품의약품안전처",
+      "title": "[보도참고] 개인용혈당측정시스템 부적합 제품 회수",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794819",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-22T08:31:12.660704+09:00"
+    },
+    {
+      "date": "2026-12-22",
+      "agency": "국토교통부",
+      "title": "항공안전을 위한 약속, 현장의 실천으로 이어갑니다",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794815",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-22T08:31:12.660704+09:00"
+    },
+    {
+      "date": "2026-12-22",
+      "agency": "교육부",
+      "title": "교육부 2030청년자문단 성과공유회 개최",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794818",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "[게시판] 교육부 2030청년자문단 성과공유회 개최 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261221139800530?input=1195m",
+      "media_checked_at": "2026-12-22T08:31:12.660704+09:00"
+    },
+    {
+      "date": "2026-12-22",
+      "agency": "교육부",
+      "title": "대한민국의 미래를 이끌 청년 인재, 2026년 대한민국 인재상 수여",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794817",
+      "unverified": false,
+      "media_press": "뉴스1",
+      "media_title": "서울과고 김민재 학생 총리상…'2026 대한민국 인재상' 100명 선정 새 창 열림",
+      "media_link": "https://www.news1.kr/society/education/6394081",
+      "media_checked_at": "2026-12-22T08:31:12.660704+09:00"
+    },
+    {
+      "date": "2026-12-22",
+      "agency": "기후에너지환경부",
+      "title": "녹조, 근원부터 잡는다… 찾아가는 현장 기술지원 본격 추진",
+      "summary": "낙동강수계 195개 소권역 정밀 진단, 맞춤형 저감 시 오염부하량 최대 36% 감축 예측▷ 무인기·인공지능 기반 오염원 탐지부터 저감까지 '찾아가는 현장 기술지원' 추진기후에너지환경부 소속 국립환경과학원(원장 김영우)은 녹조 발생을 사전에 억제하기 위해 무인기(드론) 및 인공지능(AI) 기반의 오염원 탐지기술과 과학적 유역진단 기술체계를 결합한 '찾아가는 현장 기술지원'을 추진한다고 밝혔다.녹조는 하천에서 발생하지만, 녹조 발생에 영향을 미치는 오염원은 상당 부분 하천 밖에서 유입된다. 농경지 주변의 야적퇴비나 비료, 생활오수 등의",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794816",
+      "unverified": false,
+      "media_press": "뉴스1",
+      "media_title": "낙동강 녹조 원인 하늘서 찾는다…드론·AI로 야적퇴비 추적 새 창 열림",
+      "media_link": "https://www.news1.kr/economy/env-policy/6394366",
+      "media_checked_at": "2026-12-22T08:31:12.660704+09:00"
+    }
+  ]
 }
