@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "collected_at": "2026-12-26T23:11:19.866949+09:00",
+  "date": "2026-12-27",
+  "collected_at": "2026-12-27T03:52:16.901251+09:00",
   "agencies": [
     "대통령실",
     "국무조정실",
@@ -28,18 +28,5 @@
     "법제처",
     "식품의약품안전처"
   ],
-  "items": [
-    {
-      "date": "2026-12-26",
-      "agency": "문화체육관광부",
-      "title": "반디돌봄센터 찾은 강유정 장관, \"예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것\"",
-      "summary": "",
-      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795412",
-      "unverified": false,
-      "media_press": "뉴스1",
-      "media_title": "대학로 예술인 자녀돌봄센터 ‘ 반디돌봄센터 ’ 찾은 강유정 장관 새 창 열림",
-      "media_link": "https://www.news1.kr/photos/8281938",
-      "media_checked_at": "2026-12-26T23:10:32.240882+09:00"
-    }
-  ]
+  "items": []
 }
