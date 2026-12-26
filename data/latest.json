@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "collected_at": "2026-12-26T16:09:19.290840+09:00",
+  "collected_at": "2026-12-26T23:11:19.866949+09:00",
   "agencies": [
     "대통령실",
     "국무조정실",
@@ -36,10 +36,10 @@
       "summary": "",
       "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795412",
       "unverified": false,
-      "media_press": "",
-      "media_title": "",
-      "media_link": "",
-      "media_checked_at": "2026-12-26T16:09:09.605085+09:00"
+      "media_press": "뉴스1",
+      "media_title": "대학로 예술인 자녀돌봄센터 ‘ 반디돌봄센터 ’ 찾은 강유정 장관 새 창 열림",
+      "media_link": "https://www.news1.kr/photos/8281938",
+      "media_checked_at": "2026-12-26T23:10:32.240882+09:00"
     }
   ]
 }
