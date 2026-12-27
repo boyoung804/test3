@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "collected_at": "2026-12-27T07:34:41.998675+09:00",
+  "collected_at": "2026-12-27T10:53:58.808636+09:00",
   "agencies": [
     "대통령실",
     "국무조정실",
@@ -28,5 +28,18 @@
     "법제처",
     "식품의약품안전처"
   ],
-  "items": []
+  "items": [
+    {
+      "date": "2026-12-27",
+      "agency": "보건복지부",
+      "title": "비대면진료, 이렇게 이용하세요",
+      "summary": "환자 유형별 비대면진료 이용방법 및 의약품 수령절차 안내\n제도 시행 초기 국민 불편 최소화를 위한 단계적 정착 지원",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795413",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-27T10:53:41.939511+09:00"
+    }
+  ]
 }
