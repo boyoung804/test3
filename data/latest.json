@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "collected_at": "2026-12-28T04:55:08.921382+09:00",
+  "collected_at": "2026-12-28T08:33:24.030586+09:00",
   "agencies": [
     "대통령실",
     "국무조정실",
@@ -28,5 +28,66 @@
     "법제처",
     "식품의약품안전처"
   ],
-  "items": []
+  "items": [
+    {
+      "date": "2026-12-28",
+      "agency": "중소벤처기업부",
+      "title": "2026년 벤처기업·소셜벤처 실태조사 결과 발표('25년 기준), 혁신으로 도약하는 벤처생태계 조명",
+      "summary": "총 매출액 251.2조원, 고용 84만 명 돌파… 매출액영업이익률 2.1% 기록\n중소벤처기업부(장관 이소영, 이하 중기부)는 2025년 기준 벤처기업 38,598개사와 소셜벤처기업 3,443개사의 경영성과, 고용, 연구개발 등을 분석한 '벤처기업정밀실태조사'와 '소셜벤처실태조사' 결과를 발표했다. 조사 결과에 따르면, 2025년 기준 벤처기업 총 매출액은 251.2조원으로 집계됐다. 특히 전년과 마찬가지로 삼성(357조원), 현대자동차(285조원)에 이어 재계 3위 수준을 유지하며 벤처기업 집단 전체가 하나의 독립적인 산업 축으로 ",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795465",
+      "unverified": false,
+      "media_press": "뉴스1",
+      "media_title": "벤처기업 매출 251조, 삼성·현대차 다음…고용은 4대 그룹 합계 넘어 새 창 열림",
+      "media_link": "https://www.news1.kr/industry/sb-founded/6399290",
+      "media_checked_at": "2026-12-28T08:32:03.229676+09:00"
+    },
+    {
+      "date": "2026-12-28",
+      "agency": "문화체육관광부",
+      "title": "2027년 '인공지능', '취향', '관계', '가족', '건강', '경제생활', '케이-컬처' 등 7대 사회문화 흐름 전망",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795464",
+      "unverified": false,
+      "media_press": "뉴스1",
+      "media_title": "문체부 2027년 예산 9조 6307억 확정, 22.6% 증가…청년 문화 패스 6855억 새 창 열림",
+      "media_link": "https://www.news1.kr/life-culture/general-cultural/6374608",
+      "media_checked_at": "2026-12-28T08:32:03.229676+09:00"
+    },
+    {
+      "date": "2026-12-28",
+      "agency": "문화체육관광부",
+      "title": "국민 문화예술 현장 경험 늘고,  취향과 경험 중심의 여가활동 확대",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795462",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-28T08:32:03.229676+09:00"
+    },
+    {
+      "date": "2026-12-28",
+      "agency": "식품의약품안전처",
+      "title": "급식 자율영양표시, 더 쉽고 더 편리하게",
+      "summary": "",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795463",
+      "unverified": false,
+      "media_press": "",
+      "media_title": "",
+      "media_link": "",
+      "media_checked_at": "2026-12-28T08:32:03.229676+09:00"
+    },
+    {
+      "date": "2026-12-28",
+      "agency": "국토교통부",
+      "title": "자율주행 실증 무대 전국으로… 교통취약지역 이동도 더 편리하게",
+      "summary": "【관련 국정과제】 31. 미래 모빌리티와 'K-AI 시티' 실현",
+      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795461",
+      "unverified": false,
+      "media_press": "연합뉴스",
+      "media_title": "국토부, 자율주행 실증 사업 참여 지역·기업 공모…29일 설명회 새 창 열림",
+      "media_link": "https://www.yna.co.kr/view/AKR20261225024900003?input=1195m",
+      "media_checked_at": "2026-12-28T08:32:03.229676+09:00"
+    }
+  ]
 }
